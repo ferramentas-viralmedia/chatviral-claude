@@ -1,0 +1,23 @@
+{
+  "name": "chatviral",
+  "displayName": "ChatViral by Código Viral",
+  "version": "1.0.0",
+  "description": "Roteiros de Reels prontos para gravar, ganchos reais de vídeos que viralizaram (com o link do original) e nota para ideias de vídeo, com o material do Código Viral. Para alunos do Código Viral com acesso ativo.",
+  "author": {
+    "name": "Viral Media Digital LTDA",
+    "email": "suporte@viralmedia.com.br",
+    "url": "https://mcp.codigoviral.com.br/"
+  },
+  "homepage": "https://mcp.codigoviral.com.br/claude",
+  "privacyPolicyUrl": "https://mcp.codigoviral.com.br/privacidade",
+  "repository": "https://github.com/ferramentas-viralmedia/chatviral-claude",
+  "license": "MIT",
+  "keywords": [
+    "instagram",
+    "reels",
+    "roteiro",
+    "ganchos",
+    "video-curto",
+    "codigo-viral"
+  ]
+}
